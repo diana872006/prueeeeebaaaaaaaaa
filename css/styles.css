@@ -22,10 +22,17 @@ ul{
     padding: 3rem;
     font-size: 1.3rem;
 
-    transition: 0.5s ease-in-out;
+    /* transition: 0.5s ease-in-out; */
+    
 }
 
-.efectos:hover:hover {
+/* ul li { */
+.efectos {
+    transition: color 0.5s ease;
+}
+
+/* ul li:hover */
+.efectos:hover {
     color: rgb(238, 192, 10);
     text-decoration: underline;
 }
